@@ -1,3 +1,5 @@
+![Network Packet Sniffer](assets/Network-packet-sniffer.jpg)
+
 # Packet Sniffer using Scapy
 
 This Python script is designed to capture and analyze network packets using the Scapy library. It provides a simple yet effective way to inspect network traffic and extract information such as source and destination IP addresses.
@@ -23,6 +25,7 @@ Packet sniffing is a technique used in networking to intercept and log traffic p
 
 4. **Customization**: You can customize the script to suit your specific requirements. For example, you can modify the `process_packet` function to perform additional processing on the packets or apply filters based on specific criteria.
 
-5. **Important Considerations**: 
-   - **Permissions**: Running this script may require administrative privileges, depending on your operating system and network configuration. Ensure you have the necessary permissions before executing the script.
-   - **Responsibility**: Packet sniffing tools can potentially intercept sensitive information. Always use them responsibly and in compliance with applicable laws and regulations.
+5. **Important Considerations**:
+
+- **Permissions**: Running this script may require administrative privileges, depending on your operating system and network configuration.
+- **Responsibility**: Packet sniffing tools can potentially intercept sensitive information. Always use such tools responsibly and ensure you have proper authorization to monitor network traffic.
